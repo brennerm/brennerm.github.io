@@ -47,7 +47,7 @@ currency = spec['currency']
 
 2. querying the current exchange rate for this currency
 ```python
-exchange_rates_url = 'https://api.exchangeratesapi.io/latest?symbols='
+exchange_rates_url = 'https://allratestoday.com/api/compat/exchangeratesapi/latest?symbols='
 rate = requests.get(f"{exchange_rates_url}{currency}").json()['rates'][currency]
 ```
 
